@@ -1,4 +1,4 @@
-In JavaScript three.js materials are usually setup by passing a javascript object with the 
+In JavaScript three.js materials are usually setup by passing a javascript object as an argument 
 
 ```javascript
 var material = new MeshPhongMaterial({"color": 0xff5533, 
